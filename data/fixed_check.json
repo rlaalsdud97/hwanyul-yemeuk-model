@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-11-28 16:51",
+ "generated_at": "2026-12-05 16:45",
  "currency": "USD",
  "snap_kst": "15:00",
  "test_days": 250,
  "period": [
-  "2025-12-09",
-  "2026-11-26"
+  "2025-12-11",
+  "2026-12-03"
  ],
  "results": {
   "야후 종가": {
-   "autocorr": -0.17,
-   "reversal_hit": 51.6,
+   "autocorr": -0.166,
+   "reversal_hit": 52.4,
    "model": {
     "n": 250,
-    "hit": 48.4,
+    "hit": 49.6,
     "ci95": 6.2,
-    "first_half": 45.6,
-    "second_half": 51.2,
-    "conf_cover": 66.0,
-    "conf_n": 165,
+    "first_half": 48.8,
+    "second_half": 50.4,
+    "conf_cover": 66.8,
+    "conf_n": 167,
     "conf_hit": 47.3
    }
   },
   "고정 15:00": {
-   "autocorr": -0.034,
-   "reversal_hit": 45.2,
+   "autocorr": -0.036,
+   "reversal_hit": 46.8,
    "model": {
     "n": 250,
-    "hit": 48.4,
+    "hit": 46.4,
     "ci95": 6.2,
-    "first_half": 41.6,
-    "second_half": 55.2,
-    "conf_cover": 64.0,
-    "conf_n": 160,
-    "conf_hit": 48.8
+    "first_half": 40.0,
+    "second_half": 52.8,
+    "conf_cover": 65.2,
+    "conf_n": 163,
+    "conf_hit": 43.6
    }
   }
  }
