@@ -1,19 +1,19 @@
 {
  "horizon": 1,
  "currency": "EUR",
- "generated_at": "2026-12-05 16:41",
+ "generated_at": "2026-12-12 23:48",
  "test_days": 250,
  "period": [
-  "2025-11-10",
-  "2026-12-03"
+  "2025-11-17",
+  "2026-12-10"
  ],
  "conf_threshold": 0.1,
  "results": {
   "기준선: 항상 상승": {
    "n": 250,
-   "hit": 48.8,
+   "hit": 48.4,
    "ci95": 6.2,
-   "first_half": 53.6,
+   "first_half": 52.8,
    "second_half": 44.0
   },
   "기준선: 오늘 방향 그대로": {
@@ -32,63 +32,63 @@
   },
   "A. 현재 모델 (수준 피처 + XGB)": {
    "n": 250,
-   "hit": 59.6,
+   "hit": 60.0,
    "ci95": 6.1,
-   "first_half": 59.2,
+   "first_half": 60.0,
    "second_half": 60.0,
-   "conf_cover": 58.4,
-   "conf_n": 146,
-   "conf_hit": 63.0
+   "conf_cover": 59.2,
+   "conf_n": 148,
+   "conf_hit": 62.8
   },
   "B. 변화량 피처 + XGB": {
    "n": 250,
-   "hit": 54.0,
+   "hit": 55.2,
    "ci95": 6.2,
-   "first_half": 48.8,
-   "second_half": 59.2,
-   "conf_cover": 53.2,
-   "conf_n": 133,
-   "conf_hit": 60.9
+   "first_half": 50.4,
+   "second_half": 60.0,
+   "conf_cover": 52.4,
+   "conf_n": 131,
+   "conf_hit": 62.6
   },
   "C. 변화량 피처 + 단순 XGB": {
    "n": 250,
-   "hit": 50.8,
+   "hit": 51.6,
    "ci95": 6.2,
-   "first_half": 51.2,
-   "second_half": 50.4,
-   "conf_cover": 40.4,
-   "conf_n": 101,
-   "conf_hit": 58.4
+   "first_half": 52.0,
+   "second_half": 51.2,
+   "conf_cover": 38.8,
+   "conf_n": 97,
+   "conf_hit": 60.8
   },
   "D. 변화량 피처 + 로지스틱": {
    "n": 250,
-   "hit": 48.8,
+   "hit": 49.6,
    "ci95": 6.2,
-   "first_half": 52.8,
-   "second_half": 44.8,
-   "conf_cover": 62.4,
-   "conf_n": 156,
-   "conf_hit": 46.8
+   "first_half": 53.6,
+   "second_half": 45.6,
+   "conf_cover": 60.8,
+   "conf_n": 152,
+   "conf_hit": 48.7
   },
   "E. 변화량 + 단순 XGB (최근 2년만 학습)": {
    "n": 250,
-   "hit": 52.0,
+   "hit": 52.8,
    "ci95": 6.2,
-   "first_half": 51.2,
+   "first_half": 52.8,
    "second_half": 52.8,
    "conf_cover": 42.0,
    "conf_n": 105,
-   "conf_hit": 60.0
+   "conf_hit": 61.0
   },
   "G. 변화량 + 수급·금리(전일만) + 단순 XGB": {
    "n": 250,
-   "hit": 53.2,
+   "hit": 54.0,
    "ci95": 6.2,
-   "first_half": 54.4,
-   "second_half": 52.0,
-   "conf_cover": 41.2,
-   "conf_n": 103,
-   "conf_hit": 58.3
+   "first_half": 55.2,
+   "second_half": 52.8,
+   "conf_cover": 40.4,
+   "conf_n": 101,
+   "conf_hit": 59.4
   }
  }
 }
