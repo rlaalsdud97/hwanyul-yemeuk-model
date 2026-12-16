@@ -3,65 +3,65 @@
  "target_date": "2026-12-15",
  "forecast_days": 5,
  "adjusted_note": null,
- "current_rate": 1441.7,
+ "current_rate": 1421.96,
  "crawl_ok": false,
  "crawl_msg": "실시간 보정 비활성화 → 모델 종가 사용",
- "today_signal": "🟡 HOLD",
- "percent_b": 47.0,
- "band_center": 1443.12,
- "lower_band": 1419.17,
- "upper_band": 1467.07,
+ "today_signal": "🟢 BUY",
+ "percent_b": 8.7,
+ "band_center": 1442.14,
+ "lower_band": 1417.72,
+ "upper_band": 1466.55,
  "best_model": "XGBoost",
- "best_score": 15.3,
+ "best_score": 13.93,
  "weights": {
-  "XGBoost": 71.5,
-  "ARIMA": 28.5,
+  "XGBoost": 73.8,
+  "ARIMA": 26.2,
   "Prophet": 0.0
  },
  "forecast_table": [
   {
    "Date": "2026-12-16",
-   "XGBoost": 1440.92,
-   "ARIMA": 1425.39,
-   "Final": 1436.49,
-   "Buy_Band": 1419.17,
-   "Sell_Band": 1467.07,
-   "Signal": "🟡 HOLD"
+   "XGBoost": 1421.54,
+   "ARIMA": 1413.69,
+   "Final": 1419.49,
+   "Buy_Band": 1417.72,
+   "Sell_Band": 1466.55,
+   "Signal": "🟢 BUY"
   },
   {
    "Date": "2026-12-17",
-   "XGBoost": 1438.9,
-   "ARIMA": 1425.39,
-   "Final": 1435.05,
-   "Buy_Band": 1419.17,
-   "Sell_Band": 1467.07,
-   "Signal": "🟡 HOLD"
+   "XGBoost": 1419.53,
+   "ARIMA": 1413.69,
+   "Final": 1418.0,
+   "Buy_Band": 1417.72,
+   "Sell_Band": 1466.55,
+   "Signal": "🟢 BUY"
   },
   {
    "Date": "2026-12-18",
-   "XGBoost": 1437.3,
-   "ARIMA": 1425.39,
-   "Final": 1433.9,
-   "Buy_Band": 1419.17,
-   "Sell_Band": 1467.07,
+   "XGBoost": 1418.65,
+   "ARIMA": 1413.69,
+   "Final": 1417.35,
+   "Buy_Band": 1417.72,
+   "Sell_Band": 1466.55,
    "Signal": "🟢 BUY"
   },
   {
    "Date": "2026-12-21",
-   "XGBoost": 1435.5,
-   "ARIMA": 1425.39,
-   "Final": 1432.62,
-   "Buy_Band": 1419.17,
-   "Sell_Band": 1467.07,
+   "XGBoost": 1416.07,
+   "ARIMA": 1413.69,
+   "Final": 1415.45,
+   "Buy_Band": 1417.72,
+   "Sell_Band": 1466.55,
    "Signal": "🟢 BUY"
   },
   {
    "Date": "2026-12-22",
-   "XGBoost": 1434.2,
-   "ARIMA": 1425.39,
-   "Final": 1431.69,
-   "Buy_Band": 1419.17,
-   "Sell_Band": 1467.07,
+   "XGBoost": 1418.12,
+   "ARIMA": 1413.69,
+   "Final": 1416.96,
+   "Buy_Band": 1417.72,
+   "Sell_Band": 1466.55,
    "Signal": "🟢 BUY"
   }
  ],
@@ -73,28 +73,28 @@
   "2026-12-22"
  ],
  "xgb_forecast": [
-  1440.92,
-  1438.9,
-  1437.3,
-  1435.5,
-  1434.2
+  1421.54,
+  1419.53,
+  1418.65,
+  1416.07,
+  1418.12
  ],
  "arima_forecast": [
-  1425.39,
-  1425.39,
-  1425.39,
-  1425.39,
-  1425.39
+  1413.69,
+  1413.69,
+  1413.69,
+  1413.69,
+  1413.69
  ],
  "prophet_forecast": null,
  "use_prophet": false,
  "prophet_note": null,
  "ensemble_forecast": [
-  1436.49,
-  1435.05,
-  1433.9,
-  1432.62,
-  1431.69
+  1419.49,
+  1418.0,
+  1417.35,
+  1415.45,
+  1416.96
  ],
  "history": {
   "dates": [
@@ -159,22 +159,22 @@
    1434.030029296875,
    1428.43994140625,
    1382.2900390625,
-   1441.699951171875
+   1421.9599609375
   ]
  },
  "metrics": {
   "sample_days": 21,
-  "mae": 14.94,
-  "rmse": 21.38,
-  "mape": 1.05,
-  "accuracy": 98.95,
+  "mae": 13.48,
+  "rmse": 20.36,
+  "mape": 0.95,
+  "accuracy": 99.05,
   "directional_accuracy": 55.0
  },
  "direction": {
   "label": "▼ 하락",
   "up": false,
-  "up_proba": 36.9,
-  "confidence": 63.1,
+  "up_proba": 44.1,
+  "confidence": 55.9,
   "next_date": "2026-12-16",
   "metrics": {
    "regression_da": null,
@@ -395,7 +395,7 @@
    {
     "날짜": "2026-12-14",
     "현재가": 1382.29,
-    "실제_다음날": 1441.7,
+    "실제_다음날": 1421.96,
     "실제_방향": "▲ 상승",
     "예측_방향": "▲ 상승",
     "상승확률": "90%",
@@ -406,5 +406,5 @@
   ]
  },
  "source": "auto",
- "generated_at": "2026-12-16 02:01"
+ "generated_at": "2026-12-16 19:18"
 }
