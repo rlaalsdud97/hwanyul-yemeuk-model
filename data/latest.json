@@ -1,100 +1,100 @@
 {
  "currency": "USD",
- "target_date": "2026-12-20",
+ "target_date": "2026-12-21",
  "forecast_days": 5,
  "adjusted_note": null,
- "current_rate": 1338.8,
+ "current_rate": 1342.4,
  "crawl_ok": false,
  "crawl_msg": "실시간 보정 비활성화 → 모델 종가 사용",
  "today_signal": "🔴 WAIT",
- "percent_b": 86.9,
- "band_center": 1330.06,
- "lower_band": 1318.22,
- "upper_band": 1341.9,
+ "percent_b": 100.6,
+ "band_center": 1330.24,
+ "lower_band": 1318.24,
+ "upper_band": 1342.24,
  "best_model": "XGBoost",
- "best_score": 6.48,
+ "best_score": 6.56,
  "weights": {
-  "XGBoost": 62.8,
-  "ARIMA": 37.2,
+  "XGBoost": 62.3,
+  "ARIMA": 37.7,
   "Prophet": 0.0
  },
  "forecast_table": [
   {
-   "Date": "2026-12-21",
-   "XGBoost": 1338.86,
-   "ARIMA": 1340.29,
-   "Final": 1339.39,
-   "Buy_Band": 1318.22,
-   "Sell_Band": 1341.9,
-   "Signal": "🔴 WAIT"
-  },
-  {
    "Date": "2026-12-22",
-   "XGBoost": 1339.08,
-   "ARIMA": 1340.29,
-   "Final": 1339.53,
-   "Buy_Band": 1318.22,
-   "Sell_Band": 1341.9,
+   "XGBoost": 1342.32,
+   "ARIMA": 1342.15,
+   "Final": 1342.26,
+   "Buy_Band": 1318.24,
+   "Sell_Band": 1342.24,
    "Signal": "🔴 WAIT"
   },
   {
    "Date": "2026-12-23",
-   "XGBoost": 1338.5,
-   "ARIMA": 1340.29,
-   "Final": 1339.17,
-   "Buy_Band": 1318.22,
-   "Sell_Band": 1341.9,
+   "XGBoost": 1342.55,
+   "ARIMA": 1342.15,
+   "Final": 1342.4,
+   "Buy_Band": 1318.24,
+   "Sell_Band": 1342.24,
    "Signal": "🔴 WAIT"
   },
   {
    "Date": "2026-12-24",
-   "XGBoost": 1338.95,
-   "ARIMA": 1340.29,
-   "Final": 1339.45,
-   "Buy_Band": 1318.22,
-   "Sell_Band": 1341.9,
+   "XGBoost": 1342.32,
+   "ARIMA": 1342.15,
+   "Final": 1342.26,
+   "Buy_Band": 1318.24,
+   "Sell_Band": 1342.24,
    "Signal": "🔴 WAIT"
   },
   {
    "Date": "2026-12-25",
-   "XGBoost": 1338.47,
-   "ARIMA": 1340.29,
-   "Final": 1339.15,
-   "Buy_Band": 1318.22,
-   "Sell_Band": 1341.9,
+   "XGBoost": 1342.81,
+   "ARIMA": 1342.15,
+   "Final": 1342.56,
+   "Buy_Band": 1318.24,
+   "Sell_Band": 1342.24,
+   "Signal": "🔴 WAIT"
+  },
+  {
+   "Date": "2026-12-28",
+   "XGBoost": 1342.13,
+   "ARIMA": 1342.15,
+   "Final": 1342.14,
+   "Buy_Band": 1318.24,
+   "Sell_Band": 1342.24,
    "Signal": "🔴 WAIT"
   }
  ],
  "forecast_dates": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-28"
  ],
  "xgb_forecast": [
-  1338.86,
-  1339.08,
-  1338.5,
-  1338.95,
-  1338.47
+  1342.32,
+  1342.55,
+  1342.32,
+  1342.81,
+  1342.13
  ],
  "arima_forecast": [
-  1340.29,
-  1340.29,
-  1340.29,
-  1340.29,
-  1340.29
+  1342.15,
+  1342.15,
+  1342.15,
+  1342.15,
+  1342.15
  ],
  "prophet_forecast": null,
  "use_prophet": false,
  "prophet_note": null,
  "ensemble_forecast": [
-  1339.39,
-  1339.53,
-  1339.17,
-  1339.45,
-  1339.15
+  1342.26,
+  1342.4,
+  1342.26,
+  1342.56,
+  1342.14
  ],
  "history": {
   "dates": [
@@ -127,7 +127,7 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-20"
+   "2026-12-21"
   ],
   "values": [
    1343.8399658203125,
@@ -159,27 +159,27 @@
    1340.8900146484375,
    1353.199951171875,
    1338.800048828125,
-   1338.800048828125
+   1342.4000244140625
   ]
  },
  "metrics": {
   "sample_days": 22,
-  "mae": 6.21,
-  "rmse": 7.46,
-  "mape": 0.47,
-  "accuracy": 99.53,
-  "directional_accuracy": 35.0
+  "mae": 6.39,
+  "rmse": 7.55,
+  "mape": 0.48,
+  "accuracy": 99.52,
+  "directional_accuracy": 33.3
  },
  "direction": {
   "label": "▼ 하락",
   "up": false,
-  "up_proba": 39.3,
-  "confidence": 60.7,
-  "next_date": "2026-12-21",
+  "up_proba": 39.5,
+  "confidence": 60.5,
+  "next_date": "2026-12-22",
   "metrics": {
    "regression_da": null,
-   "classifier_da": 60.0,
-   "baseline_da": 40.0,
+   "classifier_da": 55.0,
+   "baseline_da": 45.0,
    "test_days": 20
   },
   "backtest_table": [
@@ -395,16 +395,16 @@
    {
     "날짜": "2026-12-18",
     "현재가": 1338.8,
-    "실제_다음날": 1338.8,
-    "실제_방향": "▼ 하락",
+    "실제_다음날": 1342.4,
+    "실제_방향": "▲ 상승",
     "예측_방향": "▼ 하락",
     "상승확률": "43%",
-    "적중": "✅",
+    "적중": "❌",
     "_close": 1338.800048828125,
-    "_hit": true
+    "_hit": false
    }
   ]
  },
  "source": "auto",
- "generated_at": "2026-12-21 11:37"
+ "generated_at": "2026-12-22 13:09"
 }
