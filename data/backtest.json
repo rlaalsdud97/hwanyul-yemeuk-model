@@ -1,61 +1,61 @@
 {
  "horizon": 1,
  "currency": "USD",
- "generated_at": "2026-12-26 14:43",
+ "generated_at": "2027-01-02 14:57",
  "test_days": 250,
  "period": [
-  "2025-12-03",
-  "2026-12-23"
+  "2025-12-09",
+  "2026-12-30"
  ],
  "conf_threshold": 0.1,
  "results": {
   "기준선: 항상 상승": {
    "n": 250,
-   "hit": 46.4,
+   "hit": 46.8,
    "ci95": 6.2,
-   "first_half": 49.6,
-   "second_half": 43.2
+   "first_half": 51.2,
+   "second_half": 42.4
   },
   "기준선: 오늘 방향 그대로": {
    "n": 250,
-   "hit": 46.4,
+   "hit": 46.0,
    "ci95": 6.2,
-   "first_half": 50.4,
+   "first_half": 49.6,
    "second_half": 42.4
   },
   "기준선: 오늘 반대로": {
    "n": 250,
-   "hit": 53.6,
+   "hit": 54.0,
    "ci95": 6.2,
-   "first_half": 49.6,
+   "first_half": 50.4,
    "second_half": 57.6
   },
   "A. 현재 모델 (수준 피처 + XGB)": {
    "n": 250,
    "hit": 54.8,
    "ci95": 6.2,
-   "first_half": 49.6,
-   "second_half": 60.0,
-   "conf_cover": 50.0,
-   "conf_n": 125,
-   "conf_hit": 57.6
+   "first_half": 48.0,
+   "second_half": 61.6,
+   "conf_cover": 48.8,
+   "conf_n": 122,
+   "conf_hit": 56.6
   },
   "B. 변화량 피처 + XGB": {
    "n": 250,
-   "hit": 46.4,
+   "hit": 46.0,
    "ci95": 6.2,
-   "first_half": 52.0,
-   "second_half": 40.8,
-   "conf_cover": 55.6,
-   "conf_n": 139,
-   "conf_hit": 48.2
+   "first_half": 49.6,
+   "second_half": 42.4,
+   "conf_cover": 55.2,
+   "conf_n": 138,
+   "conf_hit": 47.8
   },
   "C. 변화량 피처 + 단순 XGB": {
    "n": 250,
-   "hit": 46.8,
+   "hit": 46.4,
    "ci95": 6.2,
-   "first_half": 48.0,
-   "second_half": 45.6,
+   "first_half": 45.6,
+   "second_half": 47.2,
    "conf_cover": 43.2,
    "conf_n": 108,
    "conf_hit": 47.2
@@ -64,31 +64,31 @@
    "n": 250,
    "hit": 47.2,
    "ci95": 6.2,
-   "first_half": 45.6,
-   "second_half": 48.8,
-   "conf_cover": 53.6,
-   "conf_n": 134,
-   "conf_hit": 47.8
+   "first_half": 44.0,
+   "second_half": 50.4,
+   "conf_cover": 52.8,
+   "conf_n": 132,
+   "conf_hit": 47.0
   },
   "E. 변화량 + 단순 XGB (최근 2년만 학습)": {
    "n": 250,
-   "hit": 53.6,
+   "hit": 53.2,
    "ci95": 6.2,
-   "first_half": 53.6,
-   "second_half": 53.6,
-   "conf_cover": 45.6,
-   "conf_n": 114,
-   "conf_hit": 53.5
+   "first_half": 51.2,
+   "second_half": 55.2,
+   "conf_cover": 45.2,
+   "conf_n": 113,
+   "conf_hit": 53.1
   },
   "G. 변화량 + 수급·금리(전일만) + 단순 XGB": {
    "n": 250,
-   "hit": 46.4,
+   "hit": 46.0,
    "ci95": 6.2,
-   "first_half": 50.4,
-   "second_half": 42.4,
-   "conf_cover": 40.8,
-   "conf_n": 102,
-   "conf_hit": 47.1
+   "first_half": 48.0,
+   "second_half": 44.0,
+   "conf_cover": 40.4,
+   "conf_n": 101,
+   "conf_hit": 46.5
   }
  }
 }

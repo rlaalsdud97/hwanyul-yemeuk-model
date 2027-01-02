@@ -1,18 +1,18 @@
 {
  "currency": "USD",
- "generated_at": "2026-12-26 14:42",
+ "generated_at": "2027-01-02 14:56",
  "period": [
   "2020-01",
-  "2026-11"
+  "2026-12"
  ],
- "months": 83,
+ "months": 84,
  "no_buy_months": 11,
  "summary": {
   "월초 한 번에": {
-   "avg_diff_won": -0.24,
-   "ci95_won": 4.73,
-   "avg_diff_pct": -0.027,
-   "cheaper_months_pct": 49.4,
+   "avg_diff_won": -0.26,
+   "ci95_won": 4.67,
+   "avg_diff_pct": -0.029,
+   "cheaper_months_pct": 50.0,
    "by_year": {
     "2020": 4.1,
     "2021": -7.94,
@@ -20,14 +20,14 @@
     "2023": 1.09,
     "2024": -8.37,
     "2025": 5.68,
-    "2026": 7.86
+    "2026": 7.06
    }
   },
   "시그널 따라 조절": {
-   "avg_diff_won": 0.91,
-   "ci95_won": 2.06,
-   "avg_diff_pct": 0.059,
-   "cheaper_months_pct": 54.2,
+   "avg_diff_won": 0.81,
+   "ci95_won": 2.04,
+   "avg_diff_pct": 0.052,
+   "cheaper_months_pct": 54.8,
    "by_year": {
     "2020": -0.98,
     "2021": -2.36,
@@ -35,14 +35,14 @@
     "2023": 1.31,
     "2024": 5.31,
     "2025": -0.8,
-    "2026": 0.74
+    "2026": 0.09
    }
   },
   "WAIT 날만 미루기": {
-   "avg_diff_won": 0.92,
-   "ci95_won": 1.68,
-   "avg_diff_pct": 0.067,
-   "cheaper_months_pct": 59.0,
+   "avg_diff_won": 0.9,
+   "ci95_won": 1.66,
+   "avg_diff_pct": 0.065,
+   "cheaper_months_pct": 59.5,
    "by_year": {
     "2020": -1.03,
     "2021": 0.06,
@@ -50,7 +50,7 @@
     "2023": 1.13,
     "2024": 4.28,
     "2025": -0.78,
-    "2026": -1.34
+    "2026": -1.32
    }
   }
  }
